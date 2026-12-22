@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: o2c-intelligence-tool
+    runtime: docker
+    plan: free # Can be changed to pro or higher
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: OPENROUTER_API_KEY
+        sync: false # User must set this in dashboard
+      - key: PORT
+        value: 10000
+    # In case the user wants persistent data storage on Render (Pro/Disc)
+    # disk:
+    #   name: o2c-data
+    #   mountPath: /app/data
+    #   sizeGB: 1

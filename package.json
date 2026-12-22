@@ -1,0 +1,32 @@
+{
+  "name": "graph-query-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "init-db": "node scripts/init_db.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@xyflow/react": "^12.4.4",
+    "better-sqlite3": "^9.4.3",
+    "groq-sdk": "^1.1.1",
+    "next": "15.2.3",
+    "openai": "^6.32.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-force-graph": "^1.48.2",
+    "react-force-graph-2d": "^1.29.1",
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules
+.next
+.env.local
+.env
+build_output.txt
+build_final.txt
+build_utf8.txt
+schema_output.txt
+full_schema.txt
+full_schema_utf8.txt
+out
+dist
+.DS_Store
+*.log
